@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d20">
+<title>For Ankita — A Little New Year Note</title>
+<style>
+:root{--ink:#f9edf4;--muted:#c9b9cb;--pink:#ff9fc8;--rose:#e879a8;--gold:#f5d9a4;--glass:rgba(255,255,255,.075)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#100d20;color:var(--ink);font-family:Georgia,'Times New Roman',serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 15% 10%,#56345f 0,transparent 38%),radial-gradient(ellipse at 85% 70%,#49253f 0,transparent 40%),linear-gradient(145deg,#100d20,#171126 55%,#0c1020)}
+#sky{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.55;animation:blink 3s infinite ease-in-out alternate}
+@keyframes blink{to{opacity:.12;transform:scale(.55)}}
+.wrap{width:min(900px,100%);margin:auto;padding:26px 22px 70px;text-align:center}
+.topline{display:flex;justify-content:space-between;align-items:center;font:10px Arial,sans-serif;letter-spacing:2px;color:#cbb9cc;text-transform:uppercase}
+.topline span:last-child{color:var(--gold)}
+.hero{padding:75px 0 52px}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(54px,11vw,104px);line-height:.95;font-weight:400;letter-spacing:-3px;margin:24px 0 18px}
+h1 em{color:var(--pink);font-weight:400}
+.hero p{font:15px/1.9 Arial,sans-serif;color:var(--muted);max-width:570px;margin:0 auto}
+.rule{width:75px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px auto}
+.btn{border:1px solid #ffb9d2;background:linear-gradient(135deg,#ffb2d0,#e982ad);color:#2b1425;padding:14px 24px;border-radius:30px;font: bold 12px Arial,sans-serif;letter-spacing:.5px;cursor:pointer;box-shadow:0 10px 35px #e879a833;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 40px #e879a855}
+.scrollhint{margin-top:22px;font:10px Arial,sans-serif;letter-spacing:2px;color:#9f8fa6;text-transform:uppercase}
+.section{max-width:690px;margin:24px auto;padding:34px 30px;border:1px solid #ffffff1c;border-radius:24px;background:var(--glass);box-shadow:0 18px 55px #0002;backdrop-filter:blur(12px);text-align:left}
+.section.center{text-align:center}
+.kicker{font:10px Arial,sans-serif;text-transform:uppercase;letter-spacing:3px;color:var(--pink);margin-bottom:13px}
+h2{font-size:clamp(27px,5vw,38px);font-weight:400;color:var(--gold);margin:0 0 18px}
+.section p{font:14px/1.95 Arial,sans-serif;color:#e7dce8;margin:10px 0}
+.signature{font-style:italic;color:var(--pink)!important;font-family:Georgia,serif!important;font-size:19px!important;margin-top:22px!important}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.mini{padding:17px 13px;border:1px solid #ffffff18;border-radius:17px;background:#ffffff08;text-align:center}
+.mini .ico{font-size:23px;margin-bottom:9px}.mini strong{display:block;color:#ffe2ed;font-size:15px;font-weight:400;margin-bottom:6px}.mini span{font:11px/1.6 Arial,sans-serif;color:#c6b7c8}
+.note{border-left:2px solid var(--pink);padding:4px 0 4px 17px;margin:22px 0;color:#f3d9e7;font-style:italic;font-size:18px;line-height:1.65}
+.hidden{display:none}
+.reveal{animation:appear .8s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.divider{color:var(--pink);letter-spacing:10px;text-align:center;margin:24px 0;font-size:17px}
+.end{padding:50px 10px 10px}
+.end .bigheart{font-size:34px;color:var(--pink);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:scale(1.13)}}
+.end p{font:12px/1.8 Arial,sans-serif;color:#aa9cb1;letter-spacing:.5px}
+footer{font:10px Arial,sans-serif;letter-spacing:2px;color:#8d8097;margin-top:45px}
+@media(max-width:600px){.hero{padding:60px 0 40px}.section{padding:26px 21px}.cards{grid-template-columns:1fr}.mini{display:flex;align-items:center;text-align:left;gap:13px}.mini .ico{margin:0}.mini span{display:block}}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<main class="wrap">
+  <div class="topline"><span>Ek chhota sa surprise, dil se</span><span>31 · 12 · 2026</span></div>
+  <header class="hero">
+    <div class="eyebrow">New Year ka chhota sa surprise</div>
+    <h1>For <em>Ankita.</em></h1>
+    <p>Kuch wishes sirf WhatsApp forward se nahi bhejni chahiye na? Isliye tere liye ye chhoti si website banayi hai. Hope tujhe pasand aaye. ✨</p>
+    <div class="rule"></div>
+    <button class="btn" id="begin">Tere liye ek note hai ✨</button>
+    <div class="scrollhint">made with a little extra thought · 2027</div>
+  </header>
+
+  <section class="section center hidden" id="letter">
+    <div class="kicker">01 · Naye saal ki wish</div>
+    <h2>Ankita,</h2>
+    <p>Happy New Yearrr! 🎉</p>
+    <p>Bas yahi wish hai ki 2027 tere liye bahut saari khushiyan laaye, tere dreams poore hon aur tujhe itni reasons milein hasne ki ki smile rukne ka naam hi na le.</p>
+    <p>Difficult days mein bhi tu strong rahe, chhoti-chhoti cheezon mein khushi mile aur tere aas-paas hamesha aise log rahein jo tujhe genuinely appreciate karein.</p>
+    <div class="note">Tu deserve karti hai ek aisa saal jo tere liye bhi utna hi beautiful ho, jitni positivity tu doosron ke days mein laati hai.</div>
+    <p>Aur haan, ye koi copy-paste New Year message nahi hai. Puri website banayi hai maine… thodi appreciation toh banti hai yaar. 😂</p>
+    <p class="signature">Tere liye ek chhoti si wish. ♡</p>
+  </section>
+
+  <section class="section hidden" id="three">
+    <div class="kicker">02 · 2027 ke liye kuch wishes</div>
+    <h2>Meri 3 chhoti si wishes…</h2>
+    <div class="cards">
+      <div class="mini"><div class="ico">🌷</div><div><strong>Dher saari khushiyan</strong><span>Normal se din bhi special ban jaayein.</span></div></div>
+      <div class="mini"><div class="ico">🌙</div><div><strong>Thoda sukoon</strong><span>Kam tension aur zyada peaceful moments.</span></div></div>
+      <div class="mini"><div class="ico">✨</div><div><strong>Thoda magic</strong><span>Achhi surprises aur beautiful memories.</span></div></div>
+    </div>
+  </section>
+
+  <section class="section hidden" id="fun">
+    <div class="kicker">03 · Ek zaroori announcement 😂</div>
+    <h2>2027 ke official rules 😂</h2>
+    <p>Ek bahut hi unofficial meeting ke baad ye rules approve hue hain:</p>
+    <p>✦ Haste rehna. Teri smile achhi lagti hai.</p>
+    <p>✦ Ek bura din poore saal ko bura mat bana dena.</p>
+    <p>✦ Jaisi hai, waisi hi rehna. Apni wali amazing. ✨</p>
+    <p>✦ Aur Youth Parliament toh khatam ho gaya, lekin uski memories toh rahengi. Kabhi us event ko yaad karke smile kar lena. 😂</p>
+    <p class="signature">Ye notice Department of Good Vibes ki taraf se jaari hua hai. 😌</p>
+  </section>
+
+  <section class="section center hidden" id="final">
+    <div class="kicker">04 · Jaane se pehle</div>
+    <h2>Ek last baat…</h2>
+    <p>Achha laga ki Youth Parliament ke through humari jaan-pehchaan hui. Hope 2027 mein aur achhi conversations, hasi-mazaak aur yaadein banein.</p>
+    <p>2027 tere liye jo bhi laaye, meri taraf se genuinely best wishes hamesha.</p>
+    <div class="divider">✦ ✧ ✦</div>
+    <h2 style="margin-bottom:8px">Happy New Year, Ankita! 🎆</h2>
+    <p>Khush reh, apna khayal rakh aur aise hi smile karti reh. 🌸</p>
+    <p class="signature">— Tera dost</p>
+    <div class="end"><div class="bigheart">♡</div><p>YE CHHOTI SI WEBSITE SIRF TERE LIYE BANAYI HAI</p></div>
+  </section>
+
+  <div style="text-align:center"><button class="btn hidden" id="next">Continue →</button></div>
+  <footer>COPY-PASTE NAHI · DIL SE BANAYA HAI · 2027 <span style="float:right; color:#d9a8c2; font-style:italic;">
+— Mohit
+</span> </footer>
+</main>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*4)+'s';s.style.animationDuration=(2+Math.random()*4)+'s';sky.appendChild(s)}
+const ids=['letter','three','fun','final'];let step=-1;
+const next=document.getElementById('next');
+function reveal(){step++;if(step<ids.length){const el=document.getElementById(ids[step]);el.classList.remove('hidden');el.classList.add('reveal');el.scrollIntoView({behavior:'smooth',block:'center'});next.textContent=step===ids.length-1?'Read the note again ↺':'A little more →'}else{ids.forEach(id=>document.getElementById(id).classList.add('hidden'));step=-1;next.textContent='Continue →';document.querySelector('.hero').scrollIntoView({behavior:'smooth'});}}
+document.getElementById('begin').addEventListener('click',()=>{document.getElementById('begin').style.display='none';next.classList.remove('hidden');reveal()});
+next.addEventListener('click',reveal);
+</script>
+</body>
+</html>
